@@ -111,4 +111,4 @@ python -m qwenpaw.plugins.check . --runtime
 
 ## License
 
-MIT
+Apache License 2.0

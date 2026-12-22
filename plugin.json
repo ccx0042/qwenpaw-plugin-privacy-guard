@@ -2,11 +2,18 @@
   "id": "privacy-guard-hook",
   "name": "Privacy Guard Hook",
   "version": "1.0.0",
+  "type": "hook",
   "description": "Local PII & secret redaction hook with reversible placeholder vault, GB11643/Luhn validation, audit log, and /privacy slash controls for QwenPaw.",
   "author": "ccx0042",
   "entry": {
     "backend": "main.py"
   },
+  "dependencies": [],
+  "qwenpaw_version": {
+    "min": "1.0.0",
+    "max": "2.1.0"
+  },
+  "min_version": "1.0.0",
   "sdk": {
     "version": "1.0.0",
     "capabilities": [
