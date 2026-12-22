@@ -1,0 +1,1 @@
+# Zero third-party runtime dependencies; uses Python standard library only.
